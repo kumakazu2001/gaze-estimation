@@ -1,0 +1,8 @@
+,latency_listening_to_examiner_pause_max,latency_listening_to_examiner_pause_min,transition_down_to_nogaze_frequency,transition_nogaze_to_down_frequency,speaking_frames_ratio,speaking_face_ratio,speaking_down_ratio
+latency_listening_to_examiner_pause_max,,,,,,,
+latency_listening_to_examiner_pause_min,,,,,,,
+transition_down_to_nogaze_frequency,,,1.0,0.8224406573632065,0.39668325251572883,-0.21607698431031241,0.34369357967848907
+transition_nogaze_to_down_frequency,,,0.8224406573632065,1.0,0.45350366053033475,-0.1418157712739432,0.2567108869198058
+speaking_frames_ratio,,,0.39668325251572883,0.45350366053033475,1.0,-0.10795661262789144,0.16710569662717
+speaking_face_ratio,,,-0.21607698431031241,-0.1418157712739432,-0.10795661262789144,1.0,-0.4563558024435213
+speaking_down_ratio,,,0.34369357967848907,0.2567108869198058,0.16710569662717,-0.4563558024435213,1.0

@@ -1,0 +1,5 @@
+﻿model_name,balance_score,best_params
+logistic_regression,0.5550349650349651,"{'penalty': 'elasticnet', 'C': 1.8692820473265093, 'solver': 'lbfgs', 'max_iter': 1429, 'l1_ratio': 0.8728683470890866}"
+lightgbm,0.6927272727272726,"{'num_leaves': 41, 'learning_rate': 0.11039672082884579, 'feature_fraction': 0.8031166949535412, 'bagging_fraction': 0.8771567298306953, 'bagging_freq': 6, 'min_data_in_leaf': 14, 'lambda_l1': 0.7126413240453753, 'lambda_l2': 8.127735921560957}"
+random_forest,0.6604761904761905,"{'n_estimators': 235, 'max_depth': 12, 'min_samples_split': 7, 'min_samples_leaf': 8, 'max_features': 'sqrt', 'bootstrap': True}"
+rusboost,0.6291558441558441,"{'n_estimators': 153, 'learning_rate': 0.05189794335913778, 'algorithm': 'SAMME', 'max_depth': 2}"

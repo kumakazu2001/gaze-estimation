@@ -1,0 +1,166 @@
+バランス最適化結果 - ASD正解率と全体バランスの両立
+======================================================================
+
+データセット情報:
+--------------------
+ASD: 20人
+TD: 14人
+総ファイル数: 2
+
+最適化結果（バランススコア順）:
+------------------------------
+
+LOGISTIC_REGRESSION:
+  バランススコア: 0.4926
+  最良のパラメータ:
+    penalty: elasticnet
+    C: 68.25710899865616
+    solver: lbfgs
+    max_iter: 861
+    l1_ratio: 0.8906559974643009
+
+LIGHTGBM:
+  バランススコア: 0.6604
+  最良のパラメータ:
+    num_leaves: 28
+    learning_rate: 0.044536128055944625
+    feature_fraction: 0.7477477887842037
+    bagging_fraction: 0.9420766384384333
+    bagging_freq: 6
+    min_data_in_leaf: 2
+    lambda_l1: 0.8165423304887446
+    lambda_l2: 8.857944774179881
+
+RANDOM_FOREST:
+  バランススコア: 0.6697
+  最良のパラメータ:
+    n_estimators: 192
+    max_depth: 11
+    min_samples_split: 14
+    min_samples_leaf: 10
+    max_features: sqrt
+    bootstrap: False
+
+RUSBOOST:
+  バランススコア: 0.7202
+  最良のパラメータ:
+    n_estimators: 142
+    learning_rate: 0.17471435220893763
+    algorithm: SAMME
+    max_depth: 4
+
+最終評価結果（各モデル・LOOCV）:
+===================================
+
+[LOGISTIC_REGRESSION]
+ASD正解率: 0.5000
+TD正解率: 0.3571
+全体精度: 0.4412
+バランス精度: 0.4286
+バランススコア: 0.4167
+ASD F1スコア: 0.5128
+ASD適合率: 0.5263
+ASD再現率: 0.5000
+混同行列:
+---------------
+        Predicted
+        ASD  TD
+True ASD  10  10
+     TD   9   5
+誤分類ファイル一覧 (filename, true, pred, prob):
+  gaze-feature-34-40-0-5-2-0-e-5-60.csv, TD, ASD, 0.0000
+  gaze-feature-348-17-1-5-2-4-b-5-60.csv, TD, ASD, 0.0000
+  gaze-feature-333-51-0-4-2-0-b-5-60.csv, TD, ASD, 0.2595
+  gaze-feature-23-27-0-11-0-0-c-5-60.csv, ASD, TD, 1.0000
+  gaze-feature-287-27-0-11-0-0-b-5-60.csv, ASD, TD, 0.6561
+  gaze-feature-284-31-1-6-2-0-a-5-60.csv, TD, ASD, 0.0743
+  gaze-feature-29-43-0-1-2-0-e-5-30.csv, TD, ASD, 0.0932
+  gaze-feature-335-29-0-3-2-4-b-5-60.csv, TD, ASD, 0.0208
+  gaze-feature-31-21-1-11-0-0-d-5-60.csv, ASD, TD, 1.0000
+  gaze-feature-346-24-0-12-0-4-a-5-60.csv, ASD, TD, 0.9994
+  gaze-feature-36-51-1-6-2-0-c-5-60.csv, TD, ASD, 0.0000
+  gaze-feature-312-25-0-11-0-0-b-5-60.csv, ASD, TD, 1.0000
+  gaze-feature-351-25-0-11-0-3-a-5-60.csv, ASD, TD, 0.9558
+  gaze-feature-343-22-0-13-0-4-a-5-60.csv, ASD, TD, 0.9924
+  gaze-feature-322-22-0-11-0-0-b-5-60.csv, ASD, TD, 0.9997
+  gaze-feature-330-20-0-13-0-4-a-5-60.csv, ASD, TD, 0.6284
+  gaze-feature-46-19-1-0-2-3-e-5-60.csv, TD, ASD, 0.0003
+  gaze-feature-283-35-1-12-0-4-a-5-60.csv, ASD, TD, 1.0000
+  gaze-feature-17-20-1-4-2-4-b-5-60.csv, TD, ASD, 0.0000
+
+[LIGHTGBM]
+ASD正解率: 0.8500
+TD正解率: 0.7143
+全体精度: 0.7941
+バランス精度: 0.7821
+バランススコア: 0.7763
+ASD F1スコア: 0.8293
+ASD適合率: 0.8095
+ASD再現率: 0.8500
+混同行列:
+---------------
+        Predicted
+        ASD  TD
+True ASD  17   3
+     TD   4  10
+誤分類ファイル一覧 (filename, true, pred, prob):
+  gaze-feature-335-29-0-3-2-4-b-5-60.csv, TD, ASD, 0.1481
+  gaze-feature-31-21-1-11-0-0-d-5-60.csv, ASD, TD, 0.7758
+  gaze-feature-346-24-0-12-0-4-a-5-60.csv, ASD, TD, 0.5190
+  gaze-feature-36-51-1-6-2-0-c-5-60.csv, TD, ASD, 0.4233
+  gaze-feature-330-20-0-13-0-4-a-5-60.csv, ASD, TD, 0.8222
+  gaze-feature-46-19-1-0-2-3-e-5-60.csv, TD, ASD, 0.1856
+  gaze-feature-17-20-1-4-2-4-b-5-60.csv, TD, ASD, 0.1197
+
+[RANDOM_FOREST]
+ASD正解率: 0.7500
+TD正解率: 0.6429
+全体精度: 0.7059
+バランス精度: 0.6964
+バランススコア: 0.6923
+ASD F1スコア: 0.7500
+ASD適合率: 0.7500
+ASD再現率: 0.7500
+混同行列:
+---------------
+        Predicted
+        ASD  TD
+True ASD  15   5
+     TD   5   9
+誤分類ファイル一覧 (filename, true, pred, prob):
+  gaze-feature-335-29-0-3-2-4-b-5-60.csv, TD, ASD, 0.3599
+  gaze-feature-31-21-1-11-0-0-d-5-60.csv, ASD, TD, 0.6008
+  gaze-feature-346-24-0-12-0-4-a-5-60.csv, ASD, TD, 0.5731
+  gaze-feature-36-51-1-6-2-0-c-5-60.csv, TD, ASD, 0.3491
+  gaze-feature-312-25-0-11-0-0-b-5-60.csv, ASD, TD, 0.6168
+  gaze-feature-322-22-0-11-0-0-b-5-60.csv, ASD, TD, 0.6118
+  gaze-feature-330-20-0-13-0-4-a-5-60.csv, ASD, TD, 0.6891
+  gaze-feature-46-19-1-0-2-3-e-5-60.csv, TD, ASD, 0.2076
+  gaze-feature-28-26-0-5-2-0-e-5-30.csv, TD, ASD, 0.4963
+  gaze-feature-17-20-1-4-2-4-b-5-60.csv, TD, ASD, 0.2647
+
+[RUSBOOST]
+ASD正解率: 0.8500
+TD正解率: 0.7143
+全体精度: 0.7941
+バランス精度: 0.7821
+バランススコア: 0.7763
+ASD F1スコア: 0.8293
+ASD適合率: 0.8095
+ASD再現率: 0.8500
+混同行列:
+---------------
+        Predicted
+        ASD  TD
+True ASD  17   3
+     TD   4  10
+誤分類ファイル一覧 (filename, true, pred, prob):
+  gaze-feature-348-17-1-5-2-4-b-5-60.csv, TD, ASD, 0.4246
+  gaze-feature-335-29-0-3-2-4-b-5-60.csv, TD, ASD, 0.4428
+  gaze-feature-31-21-1-11-0-0-d-5-60.csv, ASD, TD, 0.8808
+  gaze-feature-346-24-0-12-0-4-a-5-60.csv, ASD, TD, 0.8131
+  gaze-feature-330-20-0-13-0-4-a-5-60.csv, ASD, TD, 0.8389
+  gaze-feature-46-19-1-0-2-3-e-5-60.csv, TD, ASD, 0.2318
+  gaze-feature-17-20-1-4-2-4-b-5-60.csv, TD, ASD, 0.2922
+
+最良モデル: rusboost

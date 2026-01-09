@@ -1,0 +1,1045 @@
+Gaze Target 特徴量抽出結果サマリー
+==================================================
+
+処理されたファイル数: 57
+
+ラベル分布:
+  TD: 29ファイル
+  ASD: 28ファイル
+
+平均顔を見ている割合: 0.230
+平均継続時間(フレーム): 93.34
+平均継続時間標準偏差(フレーム): 71.04
+平均発生頻度: 4.86 回/分
+平均遷移確率(face→nogaze): 0.5719
+平均遷移確率(nogaze→face): 0.6168
+総シーケンス数: 1488
+
+各ファイルの詳細:
+------------------------------
+ファイル: heatmap_analysis_person2_on_person1_333-51-0-4-2-0-b-5-60.csv
+  ラベル: TD
+  動画時間: 12.2分
+  顔を見ている割合: 0.430
+  継続時間の平均(フレーム): 140.73
+  継続時間の標準偏差(フレーム): 116.26
+  発生頻度: 5.51回/分
+  遷移確率(face→nogaze): 0.6716
+  遷移確率(nogaze→face): 0.8679
+  シーケンス数: 67
+  speakingの割合: 0.900
+  speakingのface割合: 0.424
+  listeningの割合: 0.078
+  listeningのface割合: 0.587
+  examiner_pauseの割合: 0.019
+  examiner_pauseのface割合: 0.159
+  Face比率変化量(speaking→listening): 0.001
+
+ファイル: heatmap_analysis_person2_on_person1_59-29-0-2-2-0-c-5-30.csv
+  ラベル: TD
+  動画時間: 3.7分
+  顔を見ている割合: 0.455
+  継続時間の平均(フレーム): 64.02
+  継続時間の標準偏差(フレーム): 39.62
+  発生頻度: 12.79回/分
+  遷移確率(face→nogaze): 0.1702
+  遷移確率(nogaze→face): 0.2778
+  シーケンス数: 47
+  speakingの割合: 0.665
+  speakingのface割合: 0.377
+  listeningの割合: 0.246
+  listeningのface割合: 0.735
+  examiner_pauseの割合: 0.032
+  examiner_pauseのface割合: 0.033
+  Face比率変化量(speaking→listening): 0.007
+
+ファイル: heatmap_analysis_person2_on_person1_56-27-1-1-2-0-e-5-60.csv
+  ラベル: TD
+  動画時間: 5.8分
+  顔を見ている割合: 0.201
+  継続時間の平均(フレーム): 81.19
+  継続時間の標準偏差(フレーム): 89.24
+  発生頻度: 4.46回/分
+  遷移確率(face→nogaze): 0.4231
+  遷移確率(nogaze→face): 0.8571
+  シーケンス数: 26
+  speakingの割合: 0.657
+  speakingのface割合: 0.071
+  listeningの割合: 0.167
+  listeningのface割合: 0.562
+  examiner_pauseの割合: 0.006
+  examiner_pauseのface割合: 0.067
+  Face比率変化量(speaking→listening): 0.002
+
+ファイル: heatmap_analysis_person2_on_person1_348-17-1-5-2-4-b-5-60.csv
+  ラベル: TD
+  動画時間: 2.1分
+  顔を見ている割合: 0.477
+  継続時間の平均(フレーム): 150.25
+  継続時間の標準偏差(フレーム): 114.53
+  発生頻度: 5.72回/分
+  遷移確率(face→nogaze): 0.8182
+  遷移確率(nogaze→face): 0.7273
+  シーケンス数: 12
+  speakingの割合: 0.635
+  speakingのface割合: 0.509
+  listeningの割合: 0.289
+  listeningのface割合: 0.374
+  examiner_pauseの割合: 0.058
+  examiner_pauseのface割合: 0.674
+  Face比率変化量(speaking→listening): -0.048
+
+ファイル: merged_heatmap_analysis_46-19-1-0-2-3-e-5-60.csv
+  ラベル: TD
+  動画時間: 2.0分
+  顔を見ている割合: 0.253
+  継続時間の平均(フレーム): 113.12
+  継続時間の標準偏差(フレーム): 104.01
+  発生頻度: 4.02回/分
+  遷移確率(face→nogaze): 0.1250
+  遷移確率(nogaze→face): 0.6000
+  シーケンス数: 8
+  speakingの割合: 0.329
+  speakingのface割合: 0.205
+  listeningの割合: 0.511
+  listeningのface割合: 0.362
+  examiner_pauseの割合: 0.061
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.047
+
+ファイル: heatmap_analysis_person2_on_person1_48-51-1-2-2-0-d-5-60.csv
+  ラベル: TD
+  動画時間: 3.3分
+  顔を見ている割合: 0.079
+  継続時間の平均(フレーム): 42.00
+  継続時間の標準偏差(フレーム): 20.07
+  発生頻度: 3.37回/分
+  遷移確率(face→nogaze): 1.0000
+  遷移確率(nogaze→face): 0.9167
+  シーケンス数: 11
+  speakingの割合: 0.406
+  speakingのface割合: 0.029
+  listeningの割合: 0.223
+  listeningのface割合: 0.127
+  examiner_pauseの割合: 0.020
+  examiner_pauseのface割合: 0.137
+  Face比率変化量(speaking→listening): 0.001
+
+ファイル: heatmap_analysis_person2_on_person1_351-25-0-11-0-3-a-5-60.csv
+  ラベル: ASD
+  動画時間: 6.0分
+  顔を見ている割合: 0.252
+  継続時間の平均(フレーム): 71.71
+  継続時間の標準偏差(フレーム): 55.47
+  発生頻度: 6.33回/分
+  遷移確率(face→nogaze): 0.3947
+  遷移確率(nogaze→face): 0.5455
+  シーケンス数: 38
+  speakingの割合: 0.757
+  speakingのface割合: 0.303
+  listeningの割合: 0.164
+  listeningのface割合: 0.123
+  examiner_pauseの割合: 0.050
+  examiner_pauseのface割合: 0.022
+  Face比率変化量(speaking→listening): -0.012
+
+ファイル: heatmap_analysis_person2_on_person1_64-34-0-2-2-0-e-5-60.csv
+  ラベル: TD
+  動画時間: 7.5分
+  顔を見ている割合: 0.030
+  継続時間の平均(フレーム): 66.50
+  継続時間の標準偏差(フレーム): 47.32
+  発生頻度: 0.80回/分
+  遷移確率(face→nogaze): 1.0000
+  遷移確率(nogaze→face): 0.6250
+  シーケンス数: 6
+  speakingの割合: 0.628
+  speakingのface割合: 0.022
+  listeningの割合: 0.231
+  listeningのface割合: 0.067
+  examiner_pauseの割合: 0.089
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.000
+
+ファイル: merged_heatmap_analysis_17-20-1-4-2-4-b-5-60.csv
+  ラベル: TD
+  動画時間: 9.8分
+  顔を見ている割合: 0.439
+  継続時間の平均(フレーム): 266.72
+  継続時間の標準偏差(フレーム): 262.29
+  発生頻度: 2.96回/分
+  遷移確率(face→nogaze): 0.1429
+  遷移確率(nogaze→face): 0.8000
+  シーケンス数: 29
+  speakingの割合: 0.477
+  speakingのface割合: 0.299
+  listeningの割合: 0.346
+  listeningのface割合: 0.786
+  examiner_pauseの割合: 0.036
+  examiner_pauseのface割合: 0.163
+  Face比率変化量(speaking→listening): 0.008
+
+ファイル: heatmap_analysis_person2_on_person1_28-26-0-5-2-0-e-5-30.csv
+  ラベル: TD
+  動画時間: 2.2分
+  顔を見ている割合: 0.229
+  継続時間の平均(フレーム): 26.74
+  継続時間の標準偏差(フレーム): 21.06
+  発生頻度: 15.45回/分
+  遷移確率(face→nogaze): 0.4412
+  遷移確率(nogaze→face): 0.9444
+  シーケンス数: 34
+  speakingの割合: 0.363
+  speakingのface割合: 0.206
+  listeningの割合: 0.326
+  listeningのface割合: 0.329
+  examiner_pauseの割合: 0.081
+  examiner_pauseのface割合: 0.075
+  Face比率変化量(speaking→listening): 0.021
+
+ファイル: heatmap_analysis_person2_on_person1_38-27-0-2-2-3-a-5-60.csv
+  ラベル: TD
+  動画時間: 9.9分
+  顔を見ている割合: 0.224
+  継続時間の平均(フレーム): 121.06
+  継続時間の標準偏差(フレーム): 84.33
+  発生頻度: 3.32回/分
+  遷移確率(face→nogaze): 0.8788
+  遷移確率(nogaze→face): 0.5750
+  シーケンス数: 33
+  speakingの割合: 0.787
+  speakingのface割合: 0.141
+  listeningの割合: 0.152
+  listeningのface割合: 0.672
+  examiner_pauseの割合: 0.034
+  examiner_pauseのface割合: 0.117
+  Face比率変化量(speaking→listening): 0.001
+
+ファイル: heatmap_analysis_person2_on_person1_35-20-1-2-2-3-a-5-60.csv
+  ラベル: TD
+  動画時間: 4.9分
+  顔を見ている割合: 0.043
+  継続時間の平均(フレーム): 63.83
+  継続時間の標準偏差(フレーム): 28.30
+  発生頻度: 1.22回/分
+  遷移確率(face→nogaze): 1.0000
+  遷移確率(nogaze→face): 0.4615
+  シーケンス数: 6
+  speakingの割合: 0.593
+  speakingのface割合: 0.044
+  listeningの割合: 0.235
+  listeningのface割合: 0.074
+  examiner_pauseの割合: 0.044
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.014
+
+ファイル: heatmap_analysis_person2_on_person1_78-45-0-12-0-0-d-5-60.csv
+  ラベル: ASD
+  動画時間: 3.4分
+  顔を見ている割合: 0.187
+  継続時間の平均(フレーム): 127.44
+  継続時間の標準偏差(フレーム): 71.76
+  発生頻度: 2.65回/分
+  遷移確率(face→nogaze): 0.0000
+  遷移確率(nogaze→face): 0.5000
+  シーケンス数: 9
+  speakingの割合: 0.360
+  speakingのface割合: 0.269
+  listeningの割合: 0.197
+  listeningのface割合: 0.308
+  examiner_pauseの割合: 0.071
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.013
+
+ファイル: heatmap_analysis_person2_on_person1_41-46-0-2-2-0-d-5-60.csv
+  ラベル: TD
+  動画時間: 3.9分
+  顔を見ている割合: 0.144
+  継続時間の平均(フレーム): 56.11
+  継続時間の標準偏差(フレーム): 69.14
+  発生頻度: 4.62回/分
+  遷移確率(face→nogaze): 0.8889
+  遷移確率(nogaze→face): 1.0000
+  シーケンス数: 18
+  speakingの割合: 0.674
+  speakingのface割合: 0.095
+  listeningの割合: 0.193
+  listeningのface割合: 0.330
+  examiner_pauseの割合: 0.036
+  examiner_pauseのface割合: 0.110
+  Face比率変化量(speaking→listening): 0.013
+
+ファイル: heatmap_analysis_person2_on_person1_71-31-1-15-0-4-d-5-60.csv
+  ラベル: ASD
+  動画時間: 2.6分
+  顔を見ている割合: 0.000
+  継続時間の平均(フレーム): 0.00
+  継続時間の標準偏差(フレーム): 0.00
+  発生頻度: 0.00回/分
+  遷移確率(face→nogaze): 0.0000
+  遷移確率(nogaze→face): 0.0000
+  シーケンス数: 0
+  speakingの割合: 0.347
+  speakingのface割合: 0.000
+  listeningの割合: 0.268
+  listeningのface割合: 0.000
+  examiner_pauseの割合: 0.036
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.000
+
+ファイル: heatmap_analysis_person2_on_person1_312-25-0-11-0-0-b-5-60.csv
+  ラベル: ASD
+  動画時間: 4.6分
+  顔を見ている割合: 0.572
+  継続時間の平均(フレーム): 190.44
+  継続時間の標準偏差(フレーム): 231.01
+  発生頻度: 5.41回/分
+  遷移確率(face→nogaze): 0.8800
+  遷移確率(nogaze→face): 1.0000
+  シーケンス数: 25
+  speakingの割合: 0.576
+  speakingのface割合: 0.510
+  listeningの割合: 0.227
+  listeningのface割合: 0.694
+  examiner_pauseの割合: 0.055
+  examiner_pauseのface割合: 0.095
+  Face比率変化量(speaking→listening): -0.003
+
+ファイル: heatmap_analysis_person2_on_person1_293-31-0-11-0-0-b-5-60.csv
+  ラベル: ASD
+  動画時間: 4.4分
+  顔を見ている割合: 0.100
+  継続時間の平均(フレーム): 46.12
+  継続時間の標準偏差(フレーム): 21.94
+  発生頻度: 3.89回/分
+  遷移確率(face→nogaze): 0.7059
+  遷移確率(nogaze→face): 0.6429
+  シーケンス数: 17
+  speakingの割合: 0.626
+  speakingのface割合: 0.057
+  listeningの割合: 0.193
+  listeningのface割合: 0.175
+  examiner_pauseの割合: 0.028
+  examiner_pauseのface割合: 0.072
+  Face比率変化量(speaking→listening): -0.001
+
+ファイル: heatmap_analysis_person2_on_person1_23-27-0-11-0-0-c-5-60.csv
+  ラベル: ASD
+  動画時間: 3.4分
+  顔を見ている割合: 0.047
+  継続時間の平均(フレーム): 31.78
+  継続時間の標準偏差(フレーム): 17.15
+  発生頻度: 2.66回/分
+  遷移確率(face→nogaze): 1.0000
+  遷移確率(nogaze→face): 0.7000
+  シーケンス数: 9
+  speakingの割合: 0.498
+  speakingのface割合: 0.009
+  listeningの割合: 0.358
+  listeningのface割合: 0.110
+  examiner_pauseの割合: 0.078
+  examiner_pauseのface割合: 0.040
+  Face比率変化量(speaking→listening): 0.003
+
+ファイル: heatmap_analysis_person2_on_person1_77-35-0-11-0-4-e-5-60.csv
+  ラベル: ASD
+  動画時間: 7.7分
+  顔を見ている割合: 0.061
+  継続時間の平均(フレーム): 44.53
+  継続時間の標準偏差(フレーム): 31.61
+  発生頻度: 2.48回/分
+  遷移確率(face→nogaze): 0.4737
+  遷移確率(nogaze→face): 0.5185
+  シーケンス数: 19
+  speakingの割合: 0.187
+  speakingのface割合: 0.102
+  listeningの割合: 0.137
+  listeningのface割合: 0.133
+  examiner_pauseの割合: 0.543
+  examiner_pauseのface割合: 0.030
+  Face比率変化量(speaking→listening): 0.001
+
+ファイル: heatmap_analysis_person2_on_person1_60-40-0-17-0-4-d-5-60.csv
+  ラベル: ASD
+  動画時間: 3.9分
+  顔を見ている割合: 0.012
+  継続時間の平均(フレーム): 21.25
+  継続時間の標準偏差(フレーム): 3.49
+  発生頻度: 1.04回/分
+  遷移確率(face→nogaze): 0.5000
+  遷移確率(nogaze→face): 0.0000
+  シーケンス数: 4
+  speakingの割合: 0.422
+  speakingのface割合: 0.000
+  listeningの割合: 0.288
+  listeningのface割合: 0.043
+  examiner_pauseの割合: 0.081
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.001
+
+ファイル: heatmap_analysis_person2_on_person1_45-25-0-14-0-4-e-5-60.csv
+  ラベル: ASD
+  動画時間: 2.3分
+  顔を見ている割合: 0.331
+  継続時間の平均(フレーム): 153.11
+  継続時間の標準偏差(フレーム): 91.42
+  発生頻度: 3.89回/分
+  遷移確率(face→nogaze): 0.4444
+  遷移確率(nogaze→face): 0.7500
+  シーケンス数: 9
+  speakingの割合: 0.239
+  speakingのface割合: 0.505
+  listeningの割合: 0.488
+  listeningのface割合: 0.385
+  examiner_pauseの割合: 0.051
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.026
+
+ファイル: merged_heatmap_analysis_283-35-1-12-0-4-a-5-60.csv
+  ラベル: ASD
+  動画時間: 1.9分
+  顔を見ている割合: 0.222
+  継続時間の平均(フレーム): 55.29
+  継続時間の標準偏差(フレーム): 23.69
+  発生頻度: 7.24回/分
+  遷移確率(face→nogaze): 0.1429
+  遷移確率(nogaze→face): 0.1111
+  シーケンス数: 14
+  speakingの割合: 0.641
+  speakingのface割合: 0.274
+  listeningの割合: 0.359
+  listeningのface割合: 0.131
+  examiner_pauseの割合: 0.000
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.015
+
+ファイル: merged_heatmap_analysis_32-37-0-2-2-0-a-5-60.csv
+  ラベル: TD
+  動画時間: 11.8分
+  顔を見ている割合: 0.262
+  継続時間の平均(フレーム): 61.10
+  継続時間の標準偏差(フレーム): 57.00
+  発生頻度: 7.72回/分
+  遷移確率(face→nogaze): 0.5824
+  遷移確率(nogaze→face): 0.7922
+  シーケンス数: 91
+  speakingの割合: 0.530
+  speakingのface割合: 0.140
+  listeningの割合: 0.358
+  listeningのface割合: 0.479
+  examiner_pauseの割合: 0.063
+  examiner_pauseのface割合: 0.186
+  Face比率変化量(speaking→listening): 0.002
+
+ファイル: heatmap_analysis_person2_on_person1_54-21-0-2-2-0-a-5-60.csv
+  ラベル: TD
+  動画時間: 1.7分
+  顔を見ている割合: 0.190
+  継続時間の平均(フレーム): 83.29
+  継続時間の標準偏差(フレーム): 48.75
+  発生頻度: 4.10回/分
+  遷移確率(face→nogaze): 0.6667
+  遷移確率(nogaze→face): 0.6667
+  シーケンス数: 7
+  speakingの割合: 0.671
+  speakingのface割合: 0.092
+  listeningの割合: 0.279
+  listeningのface割合: 0.452
+  examiner_pauseの割合: 0.024
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.025
+
+ファイル: heatmap_analysis_person2_on_person1_44-30-1-2-2-0-e-5-60.csv
+  ラベル: TD
+  動画時間: 6.0分
+  顔を見ている割合: 0.176
+  継続時間の平均(フレーム): 134.93
+  継続時間の標準偏差(フレーム): 87.33
+  発生頻度: 2.34回/分
+  遷移確率(face→nogaze): 0.1429
+  遷移確率(nogaze→face): 0.5000
+  シーケンス数: 14
+  speakingの割合: 0.480
+  speakingのface割合: 0.080
+  listeningの割合: 0.236
+  listeningのface割合: 0.551
+  examiner_pauseの割合: 0.109
+  examiner_pauseのface割合: 0.065
+  Face比率変化量(speaking→listening): 0.021
+
+ファイル: heatmap_analysis_person2_on_person1_58-24-1-2-2-4-e-5-60.csv
+  ラベル: TD
+  動画時間: 6.7分
+  顔を見ている割合: 0.276
+  継続時間の平均(フレーム): 132.40
+  継続時間の標準偏差(フレーム): 112.96
+  発生頻度: 3.75回/分
+  遷移確率(face→nogaze): 0.7600
+  遷移確率(nogaze→face): 0.7619
+  シーケンス数: 25
+  speakingの割合: 0.625
+  speakingのface割合: 0.162
+  listeningの割合: 0.271
+  listeningのface割合: 0.586
+  examiner_pauseの割合: 0.044
+  examiner_pauseのface割合: 0.167
+  Face比率変化量(speaking→listening): 0.033
+
+ファイル: heatmap_analysis_person2_on_person1_346-24-0-12-0-4-a-5-60.csv
+  ラベル: ASD
+  動画時間: 4.5分
+  顔を見ている割合: 0.260
+  継続時間の平均(フレーム): 62.59
+  継続時間の標準偏差(フレーム): 45.71
+  発生頻度: 7.49回/分
+  遷移確率(face→nogaze): 0.9706
+  遷移確率(nogaze→face): 0.9375
+  シーケンス数: 34
+  speakingの割合: 0.786
+  speakingのface割合: 0.243
+  listeningの割合: 0.179
+  listeningのface割合: 0.364
+  examiner_pauseの割合: 0.012
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.005
+
+ファイル: heatmap_analysis_person2_on_person1_342-22-0-13-0-0-b-5-60.csv
+  ラベル: ASD
+  動画時間: 3.2分
+  顔を見ている割合: 0.047
+  継続時間の平均(フレーム): 38.86
+  継続時間の標準偏差(フレーム): 18.51
+  発生頻度: 2.16回/分
+  遷移確率(face→nogaze): 0.5714
+  遷移確率(nogaze→face): 0.5556
+  シーケンス数: 7
+  speakingの割合: 0.571
+  speakingのface割合: 0.063
+  listeningの割合: 0.224
+  listeningのface割合: 0.047
+  examiner_pauseの割合: 0.023
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.002
+
+ファイル: heatmap_analysis_person2_on_person1_335-29-0-3-2-4-b-5-60.csv
+  ラベル: TD
+  動画時間: 9.2分
+  顔を見ている割合: 0.177
+  継続時間の平均(フレーム): 69.64
+  継続時間の標準偏差(フレーム): 65.65
+  発生頻度: 4.58回/分
+  遷移確率(face→nogaze): 0.8049
+  遷移確率(nogaze→face): 0.5000
+  シーケンス数: 42
+  speakingの割合: 0.818
+  speakingのface割合: 0.145
+  listeningの割合: 0.165
+  listeningのface割合: 0.334
+  examiner_pauseの割合: 0.000
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.020
+
+ファイル: heatmap_analysis_person2_on_person1_284-31-1-6-2-0-a-5-60.csv
+  ラベル: TD
+  動画時間: 2.8分
+  顔を見ている割合: 0.262
+  継続時間の平均(フレーム): 103.38
+  継続時間の標準偏差(フレーム): 73.48
+  発生頻度: 4.57回/分
+  遷移確率(face→nogaze): 0.8462
+  遷移確率(nogaze→face): 0.6250
+  シーケンス数: 13
+  speakingの割合: 0.604
+  speakingのface割合: 0.079
+  listeningの割合: 0.293
+  listeningのface割合: 0.638
+  examiner_pauseの割合: 0.080
+  examiner_pauseのface割合: 0.296
+  Face比率変化量(speaking→listening): 0.019
+
+ファイル: heatmap_analysis_person2_on_person1_287-27-0-11-0-0-b-5-60.csv
+  ラベル: ASD
+  動画時間: 7.5分
+  顔を見ている割合: 0.122
+  継続時間の平均(フレーム): 51.59
+  継続時間の標準偏差(フレーム): 29.45
+  発生頻度: 4.24回/分
+  遷移確率(face→nogaze): 0.8438
+  遷移確率(nogaze→face): 0.9643
+  シーケンス数: 32
+  speakingの割合: 0.604
+  speakingのface割合: 0.105
+  listeningの割合: 0.156
+  listeningのface割合: 0.235
+  examiner_pauseの割合: 0.069
+  examiner_pauseのface割合: 0.034
+  Face比率変化量(speaking→listening): 0.002
+
+ファイル: heatmap_analysis_person2_on_person1_29-43-0-1-2-0-e-5-30.csv
+  ラベル: TD
+  動画時間: 6.4分
+  顔を見ている割合: 0.221
+  継続時間の平均(フレーム): 40.77
+  継続時間の標準偏差(フレーム): 33.91
+  発生頻度: 9.74回/分
+  遷移確率(face→nogaze): 0.4677
+  遷移確率(nogaze→face): 0.8857
+  シーケンス数: 62
+  speakingの割合: 0.758
+  speakingのface割合: 0.185
+  listeningの割合: 0.190
+  listeningのface割合: 0.391
+  examiner_pauseの割合: 0.036
+  examiner_pauseのface割合: 0.091
+  Face比率変化量(speaking→listening): 0.001
+
+ファイル: heatmap_analysis_person2_on_person1_290-38-1-11-0-0-a-5-60.csv
+  ラベル: ASD
+  動画時間: 4.1分
+  顔を見ている割合: 0.279
+  継続時間の平均(フレーム): 79.38
+  継続時間の標準偏差(フレーム): 73.54
+  発生頻度: 6.34回/分
+  遷移確率(face→nogaze): 0.8462
+  遷移確率(nogaze→face): 0.9600
+  シーケンス数: 26
+  speakingの割合: 0.708
+  speakingのface割合: 0.179
+  listeningの割合: 0.292
+  listeningのface割合: 0.522
+  examiner_pauseの割合: 0.000
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.001
+
+ファイル: merged_heatmap_analysis_47-31-0-12-0-0-a-5-60.csv
+  ラベル: ASD
+  動画時間: 6.4分
+  顔を見ている割合: 0.026
+  継続時間の平均(フレーム): 29.70
+  継続時間の標準偏差(フレーム): 14.18
+  発生頻度: 1.56回/分
+  遷移確率(face→nogaze): 0.3000
+  遷移確率(nogaze→face): 0.2857
+  シーケンス数: 10
+  speakingの割合: 0.246
+  speakingのface割合: 0.000
+  listeningの割合: 0.231
+  listeningのface割合: 0.050
+  examiner_pauseの割合: 0.281
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.001
+
+ファイル: heatmap_analysis_person2_on_person1_330-20-0-13-0-4-a-5-60.csv
+  ラベル: ASD
+  動画時間: 12.0分
+  顔を見ている割合: 0.493
+  継続時間の平均(フレーム): 124.19
+  継続時間の標準偏差(フレーム): 124.70
+  発生頻度: 7.15回/分
+  遷移確率(face→nogaze): 0.8471
+  遷移確率(nogaze→face): 0.9605
+  シーケンス数: 86
+  speakingの割合: 0.338
+  speakingのface割合: 0.411
+  listeningの割合: 0.621
+  listeningのface割合: 0.544
+  examiner_pauseの割合: 0.033
+  examiner_pauseのface割合: 0.464
+  Face比率変化量(speaking→listening): 0.007
+
+ファイル: heatmap_analysis_person2_on_person1_334-23-1-12-0-0-b-5-60.csv
+  ラベル: ASD
+  動画時間: 5.6分
+  顔を見ている割合: 0.005
+  継続時間の平均(フレーム): 54.00
+  継続時間の標準偏差(フレーム): 0.00
+  発生頻度: 0.18回/分
+  遷移確率(face→nogaze): 1.0000
+  遷移確率(nogaze→face): 0.0000
+  シーケンス数: 1
+  speakingの割合: 0.042
+  speakingのface割合: 0.000
+  listeningの割合: 0.211
+  listeningのface割合: 0.025
+  examiner_pauseの割合: 0.689
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.005
+
+ファイル: merged_heatmap_analysis_18-40-0-2-2-0-c-5-30.csv
+  ラベル: TD
+  動画時間: 6.6分
+  顔を見ている割合: 0.491
+  継続時間の平均(フレーム): 64.26
+  継続時間の標準偏差(フレーム): 41.12
+  発生頻度: 13.76回/分
+  遷移確率(face→nogaze): 0.3111
+  遷移確率(nogaze→face): 0.7632
+  シーケンス数: 91
+  speakingの割合: 0.698
+  speakingのface割合: 0.505
+  listeningの割合: 0.216
+  listeningのface割合: 0.612
+  examiner_pauseの割合: 0.022
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.003
+
+ファイル: heatmap_analysis_person2_on_person1_39-32-0-16-0-0-c-5-60.csv
+  ラベル: ASD
+  動画時間: 8.0分
+  顔を見ている割合: 0.237
+  継続時間の平均(フレーム): 213.38
+  継続時間の標準偏差(フレーム): 200.77
+  発生頻度: 2.00回/分
+  遷移確率(face→nogaze): 0.1250
+  遷移確率(nogaze→face): 0.6000
+  シーケンス数: 16
+  speakingの割合: 0.493
+  speakingのface割合: 0.208
+  listeningの割合: 0.236
+  listeningのface割合: 0.239
+  examiner_pauseの割合: 0.044
+  examiner_pauseのface割合: 0.227
+  Face比率変化量(speaking→listening): 0.003
+
+ファイル: merged_heatmap_analysis_63-22-1-1-2-4-a-5-30.csv
+  ラベル: TD
+  動画時間: 1.3分
+  顔を見ている割合: 0.348
+  継続時間の平均(フレーム): 27.10
+  継続時間の標準偏差(フレーム): 26.18
+  発生頻度: 23.09回/分
+  遷移確率(face→nogaze): 0.8929
+  遷移確率(nogaze→face): 0.8077
+  シーケンス数: 29
+  speakingの割合: 0.432
+  speakingのface割合: 0.299
+  listeningの割合: 0.352
+  listeningのface割合: 0.506
+  examiner_pauseの割合: 0.015
+  examiner_pauseのface割合: 0.629
+  Face比率変化量(speaking→listening): 0.070
+
+ファイル: merged_heatmap_analysis_36-51-1-6-2-0-c-5-60.csv
+  ラベル: TD
+  動画時間: 15.6分
+  顔を見ている割合: 0.246
+  継続時間の平均(フレーム): 101.81
+  継続時間の標準偏差(フレーム): 63.39
+  発生頻度: 4.35回/分
+  遷移確率(face→nogaze): 0.9706
+  遷移確率(nogaze→face): 0.9437
+  シーケンス数: 68
+  speakingの割合: 0.809
+  speakingのface割合: 0.270
+  listeningの割合: 0.155
+  listeningのface割合: 0.161
+  examiner_pauseの割合: 0.023
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.005
+
+ファイル: heatmap_analysis_person2_on_person1_73-35-0-2-2-4-e-5-60.csv
+  ラベル: TD
+  動画時間: 3.0分
+  顔を見ている割合: 0.366
+  継続時間の平均(フレーム): 93.62
+  継続時間の標準偏差(フレーム): 58.06
+  発生頻度: 7.03回/分
+  遷移確率(face→nogaze): 0.6190
+  遷移確率(nogaze→face): 0.5000
+  シーケンス数: 21
+  speakingの割合: 0.556
+  speakingのface割合: 0.404
+  listeningの割合: 0.242
+  listeningのface割合: 0.530
+  examiner_pauseの割合: 0.055
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.016
+
+ファイル: merged_heatmap_analysis_322-22-0-11-0-0-b-5-60.csv
+  ラベル: ASD
+  動画時間: 5.1分
+  顔を見ている割合: 0.610
+  継続時間の平均(フレーム): 125.62
+  継続時間の標準偏差(フレーム): 81.45
+  発生頻度: 8.74回/分
+  遷移確率(face→nogaze): 0.7955
+  遷移確率(nogaze→face): 0.8718
+  シーケンス数: 45
+  speakingの割合: 0.413
+  speakingのface割合: 0.430
+  listeningの割合: 0.526
+  listeningのface割合: 0.779
+  examiner_pauseの割合: 0.035
+  examiner_pauseのface割合: 0.034
+  Face比率変化量(speaking→listening): 0.036
+
+ファイル: heatmap_analysis_person2_on_person1_43-33-1-16-0-0-c-5-60.csv
+  ラベル: ASD
+  動画時間: 4.6分
+  顔を見ている割合: 0.024
+  継続時間の平均(フレーム): 50.25
+  継続時間の標準偏差(フレーム): 17.27
+  発生頻度: 0.87回/分
+  遷移確率(face→nogaze): 1.0000
+  遷移確率(nogaze→face): 0.4286
+  シーケンス数: 4
+  speakingの割合: 0.406
+  speakingのface割合: 0.000
+  listeningの割合: 0.367
+  listeningのface割合: 0.048
+  examiner_pauseの割合: 0.099
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.015
+
+ファイル: heatmap_analysis_person2_on_person1_52-37-0-12-0-3-d-5-60.csv
+  ラベル: ASD
+  動画時間: 3.7分
+  顔を見ている割合: 0.030
+  継続時間の平均(フレーム): 28.14
+  継続時間の標準偏差(フレーム): 9.85
+  発生頻度: 1.91回/分
+  遷移確率(face→nogaze): 0.1429
+  遷移確率(nogaze→face): 0.2500
+  シーケンス数: 7
+  speakingの割合: 0.709
+  speakingのface割合: 0.028
+  listeningの割合: 0.236
+  listeningのface割合: 0.041
+  examiner_pauseの割合: 0.038
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.003
+
+ファイル: heatmap_analysis_person2_on_person1_343-22-0-13-0-4-a-5-60.csv
+  ラベル: ASD
+  動画時間: 13.3分
+  顔を見ている割合: 0.084
+  継続時間の平均(フレーム): 95.95
+  継続時間の標準偏差(フレーム): 65.86
+  発生頻度: 1.58回/分
+  遷移確率(face→nogaze): 0.5714
+  遷移確率(nogaze→face): 0.4444
+  シーケンス数: 21
+  speakingの割合: 0.759
+  speakingのface割合: 0.099
+  listeningの割合: 0.158
+  listeningのface割合: 0.059
+  examiner_pauseの割合: 0.053
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.004
+
+ファイル: heatmap_analysis_person2_on_person1_361-23-0-12-0-4-b-5-60.csv
+  ラベル: ASD
+  動画時間: 5.6分
+  顔を見ている割合: 0.253
+  継続時間の平均(フレーム): 168.80
+  継続時間の標準偏差(フレーム): 157.64
+  発生頻度: 2.69回/分
+  遷移確率(face→nogaze): 0.6667
+  遷移確率(nogaze→face): 0.7500
+  シーケンス数: 15
+  speakingの割合: 0.543
+  speakingのface割合: 0.136
+  listeningの割合: 0.275
+  listeningのface割合: 0.512
+  examiner_pauseの割合: 0.108
+  examiner_pauseのface割合: 0.058
+  Face比率変化量(speaking→listening): -0.005
+
+ファイル: heatmap_analysis_person2_on_person1_50-24-0-2-2-4-d-5-60.csv
+  ラベル: TD
+  動画時間: 3.0分
+  顔を見ている割合: 0.152
+  継続時間の平均(フレーム): 67.25
+  継続時間の標準偏差(フレーム): 73.81
+  発生頻度: 4.06回/分
+  遷移確率(face→nogaze): 0.0000
+  遷移確率(nogaze→face): 0.0000
+  シーケンス数: 12
+  speakingの割合: 0.339
+  speakingのface割合: 0.293
+  listeningの割合: 0.157
+  listeningのface割合: 0.275
+  examiner_pauseの割合: 0.041
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.004
+
+ファイル: heatmap_analysis_person2_on_person1_51-27-0-2-2-0-d-5-60.csv
+  ラベル: TD
+  動画時間: 9.9分
+  顔を見ている割合: 0.201
+  継続時間の平均(フレーム): 68.83
+  継続時間の標準偏差(フレーム): 59.81
+  発生頻度: 5.25回/分
+  遷移確率(face→nogaze): 0.6538
+  遷移確率(nogaze→face): 0.9024
+  シーケンス数: 52
+  speakingの割合: 0.687
+  speakingのface割合: 0.189
+  listeningの割合: 0.106
+  listeningのface割合: 0.502
+  examiner_pauseの割合: 0.156
+  examiner_pauseのface割合: 0.024
+  Face比率変化量(speaking→listening): -0.011
+
+ファイル: heatmap_analysis_person2_on_person1_9-25-0-14-0-3-c-5-60.csv
+  ラベル: ASD
+  動画時間: 4.3分
+  顔を見ている割合: 0.670
+  継続時間の平均(フレーム): 468.00
+  継続時間の標準偏差(フレーム): 281.31
+  発生頻度: 2.58回/分
+  遷移確率(face→nogaze): 0.1818
+  遷移確率(nogaze→face): 1.0000
+  シーケンス数: 11
+  speakingの割合: 0.293
+  speakingのface割合: 0.950
+  listeningの割合: 0.356
+  listeningのface割合: 0.571
+  examiner_pauseの割合: 0.044
+  examiner_pauseのface割合: 0.107
+  Face比率変化量(speaking→listening): -0.064
+
+ファイル: heatmap_analysis_person2_on_person1_349-35-0-11-0-0-b-5-60.csv
+  ラベル: ASD
+  動画時間: 8.5分
+  顔を見ている割合: 0.063
+  継続時間の平均(フレーム): 56.29
+  継続時間の標準偏差(フレーム): 48.81
+  発生頻度: 2.01回/分
+  遷移確率(face→nogaze): 0.7059
+  遷移確率(nogaze→face): 0.4062
+  シーケンス数: 17
+  speakingの割合: 0.719
+  speakingのface割合: 0.031
+  listeningの割合: 0.151
+  listeningのface割合: 0.246
+  examiner_pauseの割合: 0.042
+  examiner_pauseのface割合: 0.043
+  Face比率変化量(speaking→listening): -0.002
+
+ファイル: merged_heatmap_analysis_288-23-0-12-0-4-b-5-60.csv
+  ラベル: ASD
+  動画時間: 3.1分
+  顔を見ている割合: 0.061
+  継続時間の平均(フレーム): 57.00
+  継続時間の標準偏差(フレーム): 34.82
+  発生頻度: 1.93回/分
+  遷移確率(face→nogaze): 0.3333
+  遷移確率(nogaze→face): 0.3333
+  シーケンス数: 6
+  speakingの割合: 0.350
+  speakingのface割合: 0.012
+  listeningの割合: 0.506
+  listeningのface割合: 0.112
+  examiner_pauseの割合: 0.076
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.048
+
+ファイル: heatmap_analysis_person2_on_person1_31-21-1-11-0-0-d-5-60.csv
+  ラベル: ASD
+  動画時間: 8.6分
+  顔を見ている割合: 0.409
+  継続時間の平均(フレーム): 134.68
+  継続時間の標準偏差(フレーム): 171.75
+  発生頻度: 5.47回/分
+  遷移確率(face→nogaze): 0.5217
+  遷移確率(nogaze→face): 0.5278
+  シーケンス数: 47
+  speakingの割合: 0.795
+  speakingのface割合: 0.322
+  listeningの割合: 0.174
+  listeningのface割合: 0.742
+  examiner_pauseの割合: 0.011
+  examiner_pauseのface割合: 0.663
+  Face比率変化量(speaking→listening): 0.000
+
+ファイル: heatmap_analysis_person2_on_person1_62-58-1-2-2-3-a-5-60.csv
+  ラベル: TD
+  動画時間: 2.5分
+  顔を見ている割合: 0.139
+  継続時間の平均(フレーム): 123.20
+  継続時間の標準偏差(フレーム): 71.01
+  発生頻度: 2.03回/分
+  遷移確率(face→nogaze): 0.2000
+  遷移確率(nogaze→face): 0.5000
+  シーケンス数: 5
+  speakingの割合: 0.746
+  speakingのface割合: 0.063
+  listeningの割合: 0.165
+  listeningのface割合: 0.558
+  examiner_pauseの割合: 0.024
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): 0.013
+
+ファイル: merged_heatmap_analysis_21-22-1-1-2-0-a-5-60.csv
+  ラベル: TD
+  動画時間: 4.3分
+  顔を見ている割合: 0.270
+  継続時間の平均(フレーム): 88.12
+  継続時間の標準偏差(フレーム): 63.48
+  発生頻度: 5.52回/分
+  遷移確率(face→nogaze): 0.6667
+  遷移確率(nogaze→face): 0.9130
+  シーケンス数: 24
+  speakingの割合: 0.568
+  speakingのface割合: 0.196
+  listeningの割合: 0.304
+  listeningのface割合: 0.498
+  examiner_pauseの割合: 0.074
+  examiner_pauseのface割合: 0.050
+  Face比率変化量(speaking→listening): 0.030
+
+ファイル: heatmap_analysis_person2_on_person1_68-48-1-1-2-4-a-5-60.csv
+  ラベル: TD
+  動画時間: 7.3分
+  顔を見ている割合: 0.343
+  継続時間の平均(フレーム): 155.83
+  継続時間の標準偏差(フレーム): 99.51
+  発生頻度: 3.97回/分
+  遷移確率(face→nogaze): 0.6071
+  遷移確率(nogaze→face): 0.5000
+  シーケンス数: 29
+  speakingの割合: 0.851
+  speakingのface割合: 0.311
+  listeningの割合: 0.108
+  listeningのface割合: 0.686
+  examiner_pauseの割合: 0.022
+  examiner_pauseのface割合: 0.028
+  Face比率変化量(speaking→listening): 0.001
+
+ファイル: heatmap_analysis_person2_on_person1_5-36-0-15-0-3-c-5-60.csv
+  ラベル: ASD
+  動画時間: 14.4分
+  顔を見ている割合: 0.067
+  継続時間の平均(フレーム): 55.84
+  継続時間の標準偏差(フレーム): 34.54
+  発生頻度: 2.15回/分
+  遷移確率(face→nogaze): 0.0323
+  遷移確率(nogaze→face): 0.0000
+  シーケンス数: 31
+  speakingの割合: 0.430
+  speakingのface割合: 0.067
+  listeningの割合: 0.348
+  listeningのface割合: 0.094
+  examiner_pauseの割合: 0.063
+  examiner_pauseのface割合: 0.000
+  Face比率変化量(speaking→listening): -0.001
+
+ファイル: heatmap_analysis_person2_on_person1_34-40-0-5-2-0-e-5-60.csv
+  ラベル: TD
+  動画時間: 4.5分
+  顔を見ている割合: 0.435
+  継続時間の平均(フレーム): 76.67
+  継続時間の標準偏差(フレーム): 59.89
+  発生頻度: 10.20回/分
+  遷移確率(face→nogaze): 0.8478
+  遷移確率(nogaze→face): 0.9000
+  シーケンス数: 46
+  speakingの割合: 0.494
+  speakingのface割合: 0.306
+  listeningの割合: 0.408
+  listeningのface割合: 0.626
+  examiner_pauseの割合: 0.023
+  examiner_pauseのface割合: 0.105
+  Face比率変化量(speaking→listening): -0.004
+

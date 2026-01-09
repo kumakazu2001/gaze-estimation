@@ -1,0 +1,49 @@
+LIGHTGBM - オーバーフィッティング版LOOCV評価結果
+（注意: テストデータも含めて全データで学習したモデルを使用）
+======================================================================
+
+精度指標:
+------------------------------
+全体精度 (Accuracy): 0.8491 (84.91%)
+ASD正解率 (Sensitivity): 1.0000 (100.00%)
+TD正解率 (Specificity): 0.7037 (70.37%)
+バランス精度 (Balanced Accuracy): 0.8519 (85.19%)
+調和平均 (Harmonic Mean): 0.8261 (82.61%)
+
+F値:
+------------------------------
+ASD F1スコア: 0.8667 (86.67%)
+ASD適合率 (Precision): 0.7647 (76.47%)
+ASD再現率 (Recall): 1.0000 (100.00%)
+
+混同行列:
+------------------------------
+              予測
+         TD    ASD
+実際 TD  19     8
+     ASD   0    26
+
+混同行列の詳細:
+真陽性 (TP - ASDをASDと予測): 26
+偽陰性 (FN - ASDをTDと予測): 0
+偽陽性 (FP - TDをASDと予測): 8
+真陰性 (TN - TDをTDと予測): 19
+
+ASD実際数: 26
+TD実際数: 27
+ASD予測数: 34
+TD予測数: 19
+
+誤分類ファイル一覧:
+------------------------------
+誤分類数: 8
+
+ファイル名, 実際のラベル, 予測ラベル, 予測確率
+merged_heatmap_analysis_46-19-1-0-2-3-e-5-60.csv, TD, ASD, 0.3304
+heatmap_analysis_person2_on_person1_48-51-1-2-2-0-d-5-60.csv, TD, ASD, 0.4948
+heatmap_analysis_person2_on_person1_64-34-0-2-2-0-e-5-60.csv, TD, ASD, 0.6858
+merged_heatmap_analysis_17-20-1-4-2-4-b-5-60.csv, TD, ASD, 0.3358
+heatmap_analysis_person2_on_person1_28-26-0-5-2-0-e-5-30.csv, TD, ASD, 0.3691
+heatmap_analysis_person2_on_person1_35-20-1-2-2-3-a-5-60.csv, TD, ASD, 0.4461
+merged_heatmap_analysis_36-51-1-6-2-0-c-5-60.csv, TD, ASD, 0.5351
+heatmap_analysis_person2_on_person1_50-24-0-2-2-4-d-5-60.csv, TD, ASD, 0.4290

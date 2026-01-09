@@ -1,0 +1,59 @@
+RANDOM_FOREST - LOOCV評価結果
+======================================================================
+
+精度指標:
+------------------------------
+全体精度 (Accuracy): 0.6415 (64.15%)
+ASD正解率 (Sensitivity): 0.7308 (73.08%)
+TD正解率 (Specificity): 0.5556 (55.56%)
+バランス精度 (Balanced Accuracy): 0.6432 (64.32%)
+調和平均 (Harmonic Mean): 0.6312 (63.12%)
+
+F値:
+------------------------------
+ASD F1スコア: 0.6667 (66.67%)
+ASD適合率 (Precision): 0.6129 (61.29%)
+ASD再現率 (Recall): 0.7308 (73.08%)
+
+混同行列:
+------------------------------
+              予測
+         TD    ASD
+実際 TD  15    12
+     ASD   7    19
+
+混同行列の詳細:
+真陽性 (TP - ASDをASDと予測): 19
+偽陰性 (FN - ASDをTDと予測): 7
+偽陽性 (FP - TDをASDと予測): 12
+真陰性 (TN - TDをTDと予測): 15
+
+ASD実際数: 26
+TD実際数: 27
+ASD予測数: 31
+TD予測数: 22
+
+誤分類ファイル一覧:
+------------------------------
+誤分類数: 19
+
+ファイル名, 実際のラベル, 予測ラベル, 予測確率
+heatmap_analysis_person2_on_person1_59-29-0-2-2-0-c-5-30.csv, TD, ASD, 0.4755
+heatmap_analysis_person2_on_person1_48-51-1-2-2-0-d-5-60.csv, TD, ASD, 0.7415
+heatmap_analysis_person2_on_person1_64-34-0-2-2-0-e-5-60.csv, TD, ASD, 0.7722
+merged_heatmap_analysis_17-20-1-4-2-4-b-5-60.csv, TD, ASD, 0.5103
+heatmap_analysis_person2_on_person1_28-26-0-5-2-0-e-5-30.csv, TD, ASD, 0.6025
+heatmap_analysis_person2_on_person1_35-20-1-2-2-3-a-5-60.csv, TD, ASD, 0.6763
+heatmap_analysis_person2_on_person1_78-45-0-12-0-0-d-5-60.csv, ASD, TD, 0.3913
+heatmap_analysis_person2_on_person1_312-25-0-11-0-0-b-5-60.csv, ASD, TD, 0.2195
+merged_heatmap_analysis_32-37-0-2-2-0-a-5-60.csv, TD, ASD, 0.5769
+heatmap_analysis_person2_on_person1_44-30-1-2-2-0-e-5-60.csv, TD, ASD, 0.5044
+heatmap_analysis_person2_on_person1_346-24-0-12-0-4-a-5-60.csv, ASD, TD, 0.2523
+heatmap_analysis_person2_on_person1_330-20-0-13-0-4-a-5-60.csv, ASD, TD, 0.2276
+merged_heatmap_analysis_36-51-1-6-2-0-c-5-60.csv, TD, ASD, 0.6927
+merged_heatmap_analysis_322-22-0-11-0-0-b-5-60.csv, ASD, TD, 0.3285
+heatmap_analysis_person2_on_person1_361-23-0-12-0-4-b-5-60.csv, ASD, TD, 0.2379
+heatmap_analysis_person2_on_person1_50-24-0-2-2-4-d-5-60.csv, TD, ASD, 0.7920
+heatmap_analysis_person2_on_person1_31-21-1-11-0-0-d-5-60.csv, ASD, TD, 0.1509
+heatmap_analysis_person2_on_person1_62-58-1-2-2-3-a-5-60.csv, TD, ASD, 0.4186
+heatmap_analysis_person2_on_person1_34-40-0-5-2-0-e-5-60.csv, TD, ASD, 0.4404

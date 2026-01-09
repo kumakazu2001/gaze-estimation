@@ -1,0 +1,7 @@
+﻿parameter_set,accuracy_mean,accuracy_std,asd_predictions,asd_prediction_rate,confusion_matrix_asd_asd,confusion_matrix_asd_td,confusion_matrix_td_asd,confusion_matrix_td_td
+Default,0.56,0.4963869458396342,0,0.0,0,11,0,14
+Conservative,0.44,0.4963869458396343,9,0.36,3,8,6,8
+Aggressive,0.48,0.4995998398718719,12,0.48,5,6,7,7
+Dart,0.56,0.4963869458396342,0,0.0,0,11,0,14
+Goss,0.56,0.4963869458396342,0,0.0,0,11,0,14
+High_Regularization,0.56,0.4963869458396343,10,0.4,5,6,5,9

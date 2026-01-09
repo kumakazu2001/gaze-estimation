@@ -1,0 +1,41 @@
+Optuna最適化結果 - ASD正解率最大化
+============================================================
+
+データセット情報:
+--------------------
+ASD: 11人
+TD: 14人
+総ファイル数: 2
+
+最適化結果:
+--------------------
+
+LOGISTIC_REGRESSION:
+  最良のASD正解率: 1.0000
+  最良のパラメータ:
+    penalty: l1
+    C: 0.013843318195950033
+    solver: newton-cg
+    max_iter: 1271
+
+LIGHTGBM:
+  最良のASD正解率: 0.4667
+  最良のパラメータ:
+    num_leaves: 53
+    learning_rate: 0.15285473260280782
+    feature_fraction: 0.4363021058390193
+    bagging_fraction: 0.6197312919062778
+    bagging_freq: 7
+    min_data_in_leaf: 6
+    lambda_l1: 0.8715391698747488
+    lambda_l2: 1.2922138679306683
+
+RANDOM_FOREST:
+  最良のASD正解率: 0.5333
+  最良のパラメータ:
+    n_estimators: 464
+    max_depth: 16
+    min_samples_split: 3
+    min_samples_leaf: 3
+    max_features: None
+    bootstrap: False

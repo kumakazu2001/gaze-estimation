@@ -1,0 +1,120 @@
+ロジスティック回帰最適化結果
+============================================================
+
+実行日時: 2025年10月15日 12:52:15
+
+データセット情報:
+--------------------
+ASD: 11人
+TD: 14人
+総ファイル数: 2
+特徴量数: 43個
+
+最良のハイパーパラメータ:
+-------------------------
+penalty: l1
+C: 0.05751771603784153
+solver: lbfgs
+max_iter: 2753
+
+最終評価結果:
+--------------------
+ASD正解率: 1.0000
+TD正解率: 0.0000
+全体精度: 0.4400
+バランス精度: 0.5000
+バランススコア: 0.0000
+包括的スコア: 0.7440
+ASD特化スコア: 0.9137
+ASD適合率重視スコア: 0.5520
+ASD総合スコア: 0.5800
+ASD F1スコア: 0.6111
+ASD適合率: 0.4400
+ASD再現率: 1.0000
+
+混同行列:
+---------------
+        Predicted
+        ASD  TD
+True ASD  11   0
+     TD  14   0
+
+混同行列の解釈:
+  True Positive (ASD→ASD): 11人 - 正しくASDと分類
+  False Negative (ASD→TD): 0人 - ASDを見逃し
+  False Positive (TD→ASD): 14人 - TDをASDと誤分類（偽陽性）
+  True Negative (TD→TD): 0人 - 正しくTDと分類
+
+使用した特徴量:
+--------------------
+ 1. face_gaze_ratio
+ 2. down_gaze_ratio
+ 3. no_gaze_ratio
+ 4. face_gaze_sequences_count
+ 5. avg_face_gaze_duration_ratio
+ 6. std_face_gaze_duration_ratio
+ 7. max_face_gaze_duration_ratio
+ 8. min_face_gaze_duration_ratio
+ 9. median_face_gaze_duration_ratio
+10. down_gaze_sequences_count
+11. avg_down_gaze_duration_ratio
+12. std_down_gaze_duration_ratio
+13. max_down_gaze_duration_ratio
+14. min_down_gaze_duration_ratio
+15. median_down_gaze_duration_ratio
+16. no_gaze_sequences_count
+17. avg_no_gaze_duration_ratio
+18. std_no_gaze_duration_ratio
+19. max_no_gaze_duration_ratio
+20. min_no_gaze_duration_ratio
+21. median_no_gaze_duration_ratio
+22. turn_2_frames_ratio
+23. turn_2_face_gaze_ratio
+24. turn_2_down_gaze_ratio
+25. turn_2_no_gaze_ratio
+26. turn_2_face_gaze_sequences_count
+27. turn_2_avg_face_gaze_duration_ratio
+28. turn_2_std_face_gaze_duration_ratio
+29. turn_2_max_face_gaze_duration_ratio
+30. turn_2_min_face_gaze_duration_ratio
+31. turn_2_median_face_gaze_duration_ratio
+32. turn_2_down_gaze_sequences_count
+33. turn_2_avg_down_gaze_duration_ratio
+34. turn_2_std_down_gaze_duration_ratio
+35. turn_2_max_down_gaze_duration_ratio
+36. turn_2_min_down_gaze_duration_ratio
+37. turn_2_median_down_gaze_duration_ratio
+38. turn_2_no_gaze_sequences_count
+39. turn_2_avg_no_gaze_duration_ratio
+40. turn_2_std_no_gaze_duration_ratio
+41. turn_2_max_no_gaze_duration_ratio
+42. turn_2_min_no_gaze_duration_ratio
+43. turn_2_median_no_gaze_duration_ratio
+
+処理したファイル:
+--------------------
+ 1. gaze-feature-21-22-1-1-2-0-a-5-60.csv
+ 2. gaze-feature-351-25-0-11-0-3-a-5-60.csv
+ 3. gaze-feature-322-22-0-11-0-0-b-5-60.csv
+ 4. gaze-feature-31-21-1-11-0-0-d-5-60.csv
+ 5. gaze-feature-36-51-1-6-2-0-c-5-60.csv
+ 6. gaze-feature-63-22-1-1-2-4-a-5-30.csv
+ 7. gaze-feature-288-23-0-12-0-4-b-5-60.csv
+ 8. gaze-feature-18-40-0-2-2-0-c-5-30.csv
+ 9. gaze-feature-335-29-0-3-2-4-b-5-60.csv
+10. gaze-feature-28-26-0-5-2-0-e-5-30.csv
+11. gaze-feature-284-31-1-6-2-0-a-5-60.csv
+12. gaze-feature-342-22-0-13-0-0-b-5-60.csv
+13. gaze-feature-346-24-0-12-0-4-a-5-60.csv
+14. gaze-feature-32-37-0-2-2-0-a-5-60.csv
+15. gaze-feature-34-40-0-5-2-0-e-5-60.csv
+16. gaze-feature-330-20-0-13-0-4-a-5-60.csv
+17. gaze-feature-283-35-1-12-0-4-a-5-60.csv
+18. gaze-feature-333-51-0-4-2-0-b-5-60.csv
+19. gaze-feature-348-17-1-5-2-4-b-5-60.csv
+20. gaze-feature-17-20-1-4-2-4-b-5-60.csv
+21. gaze-feature-361-23-0-12-0-4-b-5-60.csv
+22. gaze-feature-343-22-0-13-0-4-a-5-60.csv
+23. gaze-feature-46-19-1-0-2-3-e-5-60.csv
+24. gaze-feature-29-43-0-1-2-0-e-5-30.csv
+25. gaze-feature-47-31-0-12-0-0-a-5-60.csv
